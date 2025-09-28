@@ -1,0 +1,101 @@
+/* Fullscreen center alignment */
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f9f7f8;
+  font-family: Arial, sans-serif;
+}
+/* Root app container - centers everything */
+.app {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   background: #fae6f6;  /* light purple (Lavender) */
+  margin: 0;
+}
+
+.task-container {
+  background: #fae6f6; /* light purple (Lavender) */
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 320px;
+}
+h1 { 
+  text-align: center; 
+  margin-bottom: 18px; 
+  color: #1f2d3d;
+}
+
+/* Input row */
+.task-input { 
+  display: flex; 
+  gap: 8px; 
+  margin-bottom: 12px; 
+}
+
+.task-input input { 
+  flex: 1; 
+  padding: 10px; 
+  border: 1px solid #ddd; 
+  border-radius: 6px; 
+}
+
+.task-input button { 
+  padding: 10px 14px; 
+  border: none; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+/* Task list */
+.task-list { 
+  list-style: none; 
+  padding: 0; 
+  margin: 0; 
+}
+
+.task-item { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  padding: 10px; 
+  border-bottom: 1px solid #f1f1f1; 
+}
+
+.task-item.completed .task-text {
+  text-decoration: none;   /* remove line-through */
+  color: green;            /* make text green */
+  opacity: 1;              /* keep full opacity */
+}
+
+
+/* Delete button */
+.delete-btn { 
+  background: #ff5c5c; 
+  color: white; 
+  border: none; 
+  padding: 6px 10px; 
+  border-radius: 4px; 
+  cursor: pointer; 
+}
+
+.no-tasks { 
+  text-align: center; 
+  color: #666; 
+  margin-top: 10px;
+}
+
+/* Reset body */
+body {
+  margin: 0;
+  background-color: #f9f9f9;
+}
